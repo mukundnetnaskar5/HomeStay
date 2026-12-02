@@ -7,12 +7,19 @@ import {
   ConciergeBell,
   DoorOpen,
   IndianRupee,
+  ImageIcon,
   Sparkles,
   UtensilsCrossed,
 } from "lucide-react";
 import { LanguageSwitcher } from "./language-switcher";
 
 const sections = [
+  {
+    href: "/settings/branding",
+    label: "Property profile",
+    description: "Homestay name and header photo.",
+    icon: ImageIcon,
+  },
   {
     href: "/settings/room-types",
     label: "Room types",

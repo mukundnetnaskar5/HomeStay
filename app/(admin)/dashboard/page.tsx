@@ -4,21 +4,44 @@ import { connection } from "next/server";
 import { getTranslations } from "next-intl/server";
 import { CalendarDays, ChevronRight, Mic, Plus } from "lucide-react";
 import { createClient } from "@/lib/supabase/server";
-import { BrandLogo } from "@/components/brand";
+import { getCurrentMembership } from "@/lib/tenant";
 import { StatusBadge } from "../bookings/status-badge";
 
 export default async function DashboardPage() {
   const t = await getTranslations("dashboard");
+  const membership = await getCurrentMembership();
+  const tenant = membership?.tenant;
+  const cover = tenant?.coverImageUrl ?? null;
 
   return (
     <div className="space-y-5">
-      <div className="flex items-center justify-between">
-        <BrandLogo showTagline />
-      </div>
-
-      <div className="space-y-1">
-        <h1 className="text-2xl font-semibold tracking-tight">{t("title")}</h1>
-        <p className="text-sm text-muted-foreground">{t("subtitle")}</p>
+      <div
+        className="relative overflow-hidden rounded-2xl border bg-gradient-to-br from-primary/20 to-primary/5 p-5"
+        style={
+          cover
+            ? {
+                backgroundImage: `linear-gradient(to top, rgba(0,0,0,0.65), rgba(0,0,0,0.15)), url(${cover})`,
+                backgroundSize: "cover",
+                backgroundPosition: "center",
+              }
+            : undefined
+        }
+      >
+        <div className={cover ? "text-white" : ""}>
+          <p
+            className={`text-xs font-medium ${cover ? "text-white/80" : "text-muted-foreground"}`}
+          >
+            {t("title")}
+          </p>
+          <h1 className="text-2xl font-semibold tracking-tight">
+            {tenant?.name ?? "Homestay"}
+          </h1>
+          <p
+            className={`text-sm ${cover ? "text-white/85" : "text-muted-foreground"}`}
+          >
+            {t("subtitle")}
+          </p>
+        </div>
       </div>
 
       <Link

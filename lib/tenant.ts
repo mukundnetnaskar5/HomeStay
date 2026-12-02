@@ -49,6 +49,7 @@ export type TenantSummary = {
   description: string | null;
   contactPhone: string | null;
   defaultLocale: string;
+  coverImageUrl: string | null;
 };
 
 export type CurrentMembership = {
@@ -78,7 +79,7 @@ export const getCurrentMembership = cache(
     const { data, error } = await supabase
       .from("memberships")
       .select(
-        "tenant_id, role, tenants(id, slug, name, description, contact_phone, default_locale)"
+        "tenant_id, role, tenants(id, slug, name, description, contact_phone, default_locale, cover_image_url)"
       )
       .eq("user_id", userId)
       .limit(1)
@@ -96,6 +97,7 @@ export const getCurrentMembership = cache(
         description: data.tenants.description,
         contactPhone: data.tenants.contact_phone,
         defaultLocale: data.tenants.default_locale,
+        coverImageUrl: data.tenants.cover_image_url,
       },
     };
   }
@@ -121,7 +123,9 @@ export const getTenantBySlug = cache(
     const supabase = createAdminClient();
     const { data, error } = await supabase
       .from("tenants")
-      .select("id, slug, name, description, contact_phone, default_locale")
+      .select(
+        "id, slug, name, description, contact_phone, default_locale, cover_image_url"
+      )
       .eq("slug", slug)
       .eq("is_active", true)
       .maybeSingle();
@@ -135,6 +139,7 @@ export const getTenantBySlug = cache(
       description: data.description,
       contactPhone: data.contact_phone,
       defaultLocale: data.default_locale,
+      coverImageUrl: data.cover_image_url,
     };
   }
 );

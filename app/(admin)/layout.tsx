@@ -44,14 +44,9 @@ async function AdminShell({ children }: { children: React.ReactNode }) {
     <NextIntlClientProvider locale={locale} messages={messages}>
     <TenantProvider value={membership}>
       <header className="sticky top-0 z-10 flex h-14 items-center justify-between border-b bg-background/95 px-4 backdrop-blur print:hidden">
-        <div className="flex flex-col leading-tight">
-          <span className="text-sm font-semibold tracking-tight">
-            {membership.tenant.name}
-          </span>
-          <span className="text-[11px] capitalize text-muted-foreground">
-            {membership.role}
-          </span>
-        </div>
+        <span className="text-xs font-medium capitalize text-muted-foreground">
+          {membership.role}
+        </span>
         <div className="flex items-center gap-3">
           <SyncStatus />
           <LogoutButton />

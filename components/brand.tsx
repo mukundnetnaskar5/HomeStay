@@ -2,10 +2,13 @@ import { House } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 /**
- * Product brand. Rename `BRAND_NAME` to rebrand the whole app in one place.
+ * Product brand. Set NEXT_PUBLIC_BRAND_NAME / NEXT_PUBLIC_BRAND_TAGLINE to
+ * rebrand the whole app (login, dashboard, installed app name) — e.g. set it to
+ * the homestay's own name for a single-property deployment.
  */
-export const BRAND_NAME = "Aangan";
-export const BRAND_TAGLINE = "Homestay manager";
+export const BRAND_NAME = process.env.NEXT_PUBLIC_BRAND_NAME || "Aangan";
+export const BRAND_TAGLINE =
+  process.env.NEXT_PUBLIC_BRAND_TAGLINE || "Homestay manager";
 
 export function BrandMark({ className }: { className?: string }) {
   return (
