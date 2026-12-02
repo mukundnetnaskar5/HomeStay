@@ -32,6 +32,11 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+# ...but keep the committed template
+!.env.local.example
+
+# local secrets / scratch notes (contains live keys)
+Info.txt
 
 # vercel
 .vercel

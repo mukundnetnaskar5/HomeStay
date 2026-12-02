@@ -1,0 +1,49 @@
+{
+  "nav": {
+    "home": "होम",
+    "bookings": "बुकिंग",
+    "menu": "मेनू",
+    "settings": "सेटिंग्ज",
+    "voice": "आवाज"
+  },
+  "dashboard": {
+    "title": "डॅशबोर्ड",
+    "subtitle": "पुन्हा स्वागत आहे. खाली जलद क्रिया.",
+    "voiceEntry": "व्हॉइस एंट्री",
+    "voiceEntryDesc": "तुमच्या भाषेत बोलून जेवण व सेवा नोंदवा.",
+    "newBooking": "नवीन बुकिंग",
+    "allBookings": "सर्व बुकिंग"
+  },
+  "bookings": {
+    "title": "बुकिंग",
+    "new": "नवीन",
+    "current": "सध्याची",
+    "upcoming": "आगामी",
+    "past": "मागील",
+    "cancelled": "रद्द",
+    "empty": "अजून कोणतीही बुकिंग नाही. नवीन बटणाने पहिली बुकिंग तयार करा.",
+    "guests": "{count, plural, other {# पाहुणे}}"
+  },
+  "checkout": {
+    "title": "चेकआउट",
+    "charges": "शुल्क",
+    "noCharges": "या बुकिंगसाठी कोणतेही शुल्क आढळले नाही.",
+    "subtotal": "उप-बेरीज",
+    "discount": "सूट",
+    "tax": "कर / जीएसटी",
+    "total": "एकूण",
+    "advancePaid": "आगाऊ भरलेले",
+    "balanceDue": "थकित रक्कम",
+    "finalize": "चेकआउट अंतिम करा",
+    "finalizeNote": "अंतिम केल्यावर नोंदी लॉक होतील आणि बुकिंग चेक-आउट होईल."
+  },
+  "settings": {
+    "title": "सेटिंग्ज",
+    "language": "भाषा",
+    "languageDesc": "अ‍ॅडमिन इंटरफेसची भाषा निवडा."
+  },
+  "common": {
+    "save": "जतन करा",
+    "cancel": "रद्द करा"
+  }
+}

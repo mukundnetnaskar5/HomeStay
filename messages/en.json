@@ -1,0 +1,49 @@
+{
+  "nav": {
+    "home": "Home",
+    "bookings": "Bookings",
+    "menu": "Menu",
+    "settings": "Settings",
+    "voice": "Voice"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "Welcome back. Quick actions below.",
+    "voiceEntry": "Voice entry",
+    "voiceEntryDesc": "Log meals & services by speaking in your language.",
+    "newBooking": "New booking",
+    "allBookings": "All bookings"
+  },
+  "bookings": {
+    "title": "Bookings",
+    "new": "New",
+    "current": "Current",
+    "upcoming": "Upcoming",
+    "past": "Past",
+    "cancelled": "Cancelled",
+    "empty": "No bookings yet. Create your first one with the New button.",
+    "guests": "{count, plural, one {# guest} other {# guests}}"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "charges": "Charges",
+    "noCharges": "No charges found for this booking.",
+    "subtotal": "Subtotal",
+    "discount": "Discount",
+    "tax": "Tax / GST",
+    "total": "Total",
+    "advancePaid": "Advance paid",
+    "balanceDue": "Balance due",
+    "finalize": "Finalize checkout",
+    "finalizeNote": "Finalizing locks the entries and marks the booking checked out."
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "languageDesc": "Choose the admin interface language."
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel"
+  }
+}
